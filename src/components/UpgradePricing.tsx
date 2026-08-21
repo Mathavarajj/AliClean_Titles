@@ -235,7 +235,7 @@ export function UpgradePricing() {
                       <span className="font-medium">
                         {plan.max_titles_clean.toLocaleString()}
                       </span>{" "}
-                      titles / month
+                      Products
                     </span>
                   </li>
                   <li className="flex items-start gap-2">
