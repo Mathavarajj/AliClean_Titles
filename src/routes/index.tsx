@@ -287,19 +287,19 @@ function Landing() {
               {
                 name: "Starter",
                 price: "$12",
-                features: ["Up to 1000 titles", "Bulk CSV upload", "CSV & XML export"],
+                features: ["Up to 1000 Products", "Bulk CSV upload", "CSV & XML export"],
                 highlight: false,
               },
               {
                 name: "Pro",
                 price: "$29",
-                features: ["Up to 5000 titles", "Bulk CSV upload", "CSV & XML export"],
+                features: ["Up to 5000 Products", "Bulk CSV upload", "CSV & XML export"],
                 highlight: true,
               },
               {
                 name: "Premium",
                 price: "$59",
-                features: ["Up to 20,000 titles", "Bulk CSV upload", "CSV & XML export"],
+                features: ["Up to 20,000 Products", "Bulk CSV upload", "CSV & XML export"],
                 highlight: false,
               },
             ].map((plan) => (

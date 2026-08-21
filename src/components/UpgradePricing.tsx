@@ -206,7 +206,7 @@ export function UpgradePricing() {
                 key={plan.id}
                 className={`relative flex flex-col rounded-2xl border bg-card p-6 transition ${
                   highlight
-                    ? "border-primary/40 shadow-[var(--shadow-elegant)]"
+                    ? "border-primary/40 shadow-(--shadow-elegant)"
                     : "border-border"
                 }`}
               >

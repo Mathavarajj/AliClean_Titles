@@ -37,21 +37,21 @@ const PRICING: PricingCard[] = [
     name: "Starter",
     price: "$12",
     titles: 1000,
-    features: ["Up to 1000 titles / month", "Bulk CSV upload", "PDF, Docs & CSV export"],
+    features: ["Up to 1000 Products", "Bulk CSV upload", "PDF, Docs & CSV export"],
   },
   {
     id: "pro",
     name: "Pro",
     price: "$29",
     titles: 5000,
-    features: ["Up to 5000 titles / month", "Bulk CSV upload", "PDF, Docs & CSV export"],
+    features: ["Up to 5000 Products", "Bulk CSV upload", "PDF, Docs & CSV export"],
   },
   {
     id: "premium",
     name: "Premium",
     price: "$59",
     titles: 20000,
-    features: ["Up to 20000 titles / month", "Bulk CSV upload", "PDF, Docs & CSV export"],
+    features: ["Up to 20000 Products", "Bulk CSV upload", "PDF, Docs & CSV export"],
   },
 ];
 
