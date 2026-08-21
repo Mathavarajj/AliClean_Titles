@@ -148,7 +148,7 @@ export function UpgradePricing() {
     <section className="mx-auto max-w-6xl px-4 pt-4 pb-16 sm:px-6">
       {/* Current plan / Trial banner */}
       {isTrial ? (
-        <div className="mb-8 flex flex-col gap-3 rounded-2xl border border-primary/30 bg-gradient-to-br from-primary/10 to-transparent p-5 sm:flex-row sm:items-center sm:justify-between">
+        <div className="mb-8 flex flex-col gap-3 rounded-2xl border border-primary/30 bg-linear-to-br from-primary/10 to-transparent p-5 sm:flex-row sm:items-center sm:justify-between">
           <div className="flex items-start gap-3">
             <div className="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-primary text-primary-foreground">
               <Sparkles className="h-5 w-5" />

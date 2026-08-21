@@ -49,7 +49,7 @@ const PRICING: PricingCard[] = [
   {
     id: "premium",
     name: "Premium",
-    price: "$59",
+    price: "$69",
     titles: 20000,
     features: ["Up to 20000 Products", "Bulk CSV upload", "PDF, Docs & CSV export"],
   },

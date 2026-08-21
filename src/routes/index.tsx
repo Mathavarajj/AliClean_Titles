@@ -298,7 +298,7 @@ function Landing() {
               },
               {
                 name: "Premium",
-                price: "$59",
+                price: "$69",
                 features: ["Up to 20,000 Products", "Bulk CSV upload", "CSV & XML export"],
                 highlight: false,
               },
