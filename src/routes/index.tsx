@@ -358,15 +358,15 @@ function Landing() {
             <span>© {new Date().getFullYear()} AliClean</span>
           </div>
           <div className="flex items-center gap-6">
-            <a href="#how" className="hover:text-slate-900">
-              How it works
-            </a>
-            <a href="#try" className="hover:text-slate-900">
-              Demo
-            </a>
-            <a href="#pricing" className="hover:text-slate-900">
-              Pricing
-            </a>
+            <Link to="/terms" className="hover:text-slate-900">
+              Terms
+            </Link>
+            <Link to="/privacy" className="hover:text-slate-900">
+              Privacy
+            </Link>
+            <Link to="/refund" className="hover:text-slate-900">
+              Refunds
+            </Link>
             <Link to="/login" className="hover:text-slate-900">
               Sign in
             </Link>
